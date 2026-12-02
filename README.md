@@ -20,7 +20,7 @@ automated tests, a three-stage CI/CD workflow, and GitHub Pages hosting.
 
 ## Live application
 
-GitHub Pages: <https://Ziadmohamed65.github.io/react-todo-cicd/>
+GitHub Pages: <https://ziadmohamed65.github.io/react-todo-cicd/>
 
 ## Tech stack
 
@@ -80,7 +80,7 @@ build prevents deployment.
 
 - Pages source: **GitHub Actions**.
 - Vite `base`: `/react-todo-cicd/`, matching
-  `https://Ziadmohamed65.github.io/react-todo-cicd/`.
+  `https://ziadmohamed65.github.io/react-todo-cicd/`.
 - The router uses `import.meta.env.BASE_URL` as its basename.
 - The build job also copies `index.html` to `404.html` so client-side routes
   still load when opened directly on GitHub Pages.
