@@ -18,7 +18,7 @@ function App() {
             id="app"
             className="ui-text-primary mx-auto flex w-full max-w-md flex-col sm:max-w-xl md:max-w-2xl"
           >
-            <Router>
+            <Router basename={import.meta.env.BASE_URL}>
               <section className="w-full">
                 <Routes>
                   <Route path="/" element={<TodosList />} />

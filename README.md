@@ -1,68 +1,90 @@
-<h1 align="center">
-  React To-Do App
-</h1>
+# React To-Do List — CI/CD Practical Exam
 
-<div align="center">
-  <p>A to-do list application made with React.</p>
+A simple React + Vite to-do list application, extended for a practical exam on
+continuous integration and continuous deployment with GitHub Actions and
+GitHub Pages.
 
-  <p>
-    <a href="https://react-todo-phix.netlify.app/">
-      <img alt="Netlify deploy status" src="https://api.netlify.com/api/v1/badges/d4c024ed-0cc2-46af-890b-1ef998289a17/deploy-status">
-    </a>
-    <a href="https://github.com/Phixyn/react-todo-app/blob/master/LICENSE">
-      <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT badge" />
-    </a>
-  </p>
+The app is based on the open-source
+[Phixyn/react-todo-app](https://github.com/Phixyn/react-todo-app) project. The
+original application logic and design are preserved; this repository adds
+automated tests, a three-stage CI/CD workflow, and GitHub Pages hosting.
 
-  ![Preview Screenshot](docs/screenshots/mobile_preview_cropped.png?raw=true)
-</div>
+## Features
 
-***
+- Add a task.
+- Mark a task as completed.
+- Delete a task.
+- Empty tasks are rejected with a validation message.
+- Tasks are stored in the browser's `localStorage` (no backend or database).
+- Existing extras such as editing, theme switching, and the About page are kept.
 
-## Table of Contents
+## Live application
 
-- [Overview](#overview)
-- [Getting Started](#getting-started)
-- [Building](#building)
-- [Testing](#testing)
-- [Usage](#usage)
-- [License](#license)
+GitHub Pages: <https://Ziadmohamed65.github.io/react-todo-cicd/>
 
-***
+## Tech stack
 
-## Overview
+- React 19 + TypeScript
+- Vite 7
+- Vitest + React Testing Library + jsdom
+- GitHub Actions
+- GitHub Pages
 
-A simple to-do list application to demonstrate my React knowledge.
+## Local development
 
-Front-end project only, no backend or database storage.
+```bash
+npm ci
+npm run dev
+```
 
-## Getting Started
+Vite serves the app at <http://localhost:5173/react-todo-cicd/> because the
+`base` path is configured for GitHub Pages.
 
-1. Clone the repository and `cd` into its root directory
-2. Run `npm install` to install dependencies
-3. Run `npm run dev` from the project directory to run in development mode
+## Tests
 
-The application is served at [http://localhost:5173](http://localhost:5173) by default.
+Automated component and integration tests use Vitest and React Testing Library.
 
-## Building
+```bash
+npm test          # single run with coverage (used by CI)
+npm run test:watch
+```
 
-Run `npm run build` to build the static assets for external or local hosting. The files will be located inside the `dist` folder by default.
+The test suite covers rendering, adding a task, rejecting an empty task,
+completing a task, and deleting a task, plus existing component/context tests.
 
-This correctly bundles React in production mode and optimizes the build for best performance.
+## Production build
 
-## Testing
+```bash
+npm run build
+```
 
-1. Run `npm run dev` to start the dev server
-2. In a separate terminal window, run `npm run cypress:run` to run end-to-end tests
+The generated static site is written to `dist/`.
 
-## Usage
+## CI/CD pipeline
 
-Write task descriptions in the text field and press `Enter` to add them to the list. You can also click on the icon inside the text field to add the task.
+Workflow file: [`.github/workflows/ci-cd.yml`](.github/workflows/ci-cd.yml)
 
-Tasks can be marked as complete by ticking the checkbox. They can also be deleted by clicking the trash icon.
+The workflow runs on every push to `main`, on pull requests targeting `main`,
+and on manual `workflow_dispatch`.
 
-**Note:** Tasks are stored in your browser only, not in a database. This project is not intended for real use.
+| Job | Depends on | What it does |
+| --- | --- | --- |
+| `test` | — | Checks out the code, installs with `npm ci`, runs `npm test`. |
+| `build` | `test` | Installs with `npm ci`, runs `npm run build`, and uploads `dist/` as the `production-build` artifact. |
+| `deploy` | `build` | Downloads `production-build`, packages it as the official Pages artifact, and deploys it with `actions/deploy-pages`. Pull requests skip this job. |
+
+Order: `test → build → deploy`. A failed test prevents the build; a failed
+build prevents deployment.
+
+## GitHub Pages configuration
+
+- Pages source: **GitHub Actions**.
+- Vite `base`: `/react-todo-cicd/`, matching
+  `https://Ziadmohamed65.github.io/react-todo-cicd/`.
+- The router uses `import.meta.env.BASE_URL` as its basename.
+- The build job also copies `index.html` to `404.html` so client-side routes
+  still load when opened directly on GitHub Pages.
 
 ## License
 
-**MIT License**. For more information see [LICENSE](https://github.com/Phixyn/react-todo-app/blob/master/LICENSE).
+MIT. See [LICENSE](LICENSE). Original project © Alpeche Pancha (Phixyn).
