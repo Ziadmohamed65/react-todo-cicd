@@ -2,53 +2,55 @@
   color-scheme: light;
 
   /* App shell */
-  --ui-app-bg: #eef2f7;
-  --ui-shell-bg: #f8fafc;
+  --ui-app-bg: #e7f3f1;
+  --ui-shell-bg: #f4fbfa;
 
   /* Surfaces */
   --ui-surface-primary: #ffffff;
-  --ui-surface-secondary: #f3f6fb;
+  --ui-surface-secondary: #eef7f5;
   --ui-surface-elevated: #ffffff;
-  --ui-surface-inset: #e9eef5;
+  --ui-surface-inset: #e1f0ed;
 
   /* Borders */
-  --ui-border-soft: #d9e1ec;
-  --ui-border-strong: #bcc8d8;
+  --ui-border-soft: #cfe4df;
+  --ui-border-strong: #accdc6;
 
   /* Text */
-  --ui-text-primary: #0f172a;
-  --ui-text-secondary: #334155;
-  --ui-text-muted: #64748b;
-  --ui-text-completed: #64748b;
-  --ui-text-inverse: #f8fafc;
+  --ui-text-primary: #0c2a28;
+  --ui-text-secondary: #2d4f4b;
+  --ui-text-muted: #53736e;
+  --ui-text-completed: #64847f;
+  --ui-text-inverse: #f4fbfa;
 
   /* Accent and state */
-  --ui-accent: #db2777;
-  --ui-accent-hover: #be185d;
-  --ui-success: #059669;
-  --ui-danger: #dc2626;
-  --ui-focus-ring: rgba(219, 39, 119, 0.35);
-  --ui-accent-glow-soft: rgba(219, 39, 119, 0.03);
-  --ui-accent-border-soft: #daa2c4;
-  --ui-accent-border-medium: #ca7eab;
-  --ui-accent-border-strong: #cf649c;
-  --ui-accent-border-input: #cb74a6;
-  --ui-accent-surface-soft: #fceef4;
-  --ui-accent-surface-checkbox: #efd1e3;
-  --ui-accent-shadow-soft: rgba(219, 39, 119, 0.1);
-  --ui-accent-shadow-checkbox: rgba(219, 39, 119, 0.14);
+  --ui-accent: #0f766e;
+  --ui-accent-hover: #115e59;
+  --ui-success: #15803d;
+  --ui-danger: #b91c1c;
+  --ui-focus-ring: rgba(15, 118, 110, 0.32);
+  --ui-accent-glow-soft: rgba(15, 118, 110, 0.06);
+  --ui-accent-border-soft: #9fcfc8;
+  --ui-accent-border-medium: #6fb8ae;
+  --ui-accent-border-strong: #3fa295;
+  --ui-accent-border-input: #58b0a5;
+  --ui-accent-surface-soft: #e4f6f3;
+  --ui-accent-surface-checkbox: #c7eae4;
+  --ui-accent-shadow-soft: rgba(15, 118, 110, 0.1);
+  --ui-accent-shadow-checkbox: rgba(15, 118, 110, 0.14);
   --ui-surface-elevated-translucent: rgba(255, 255, 255, 0.88);
-  --ui-selection-bg: rgba(219, 39, 119, 0.22);
-  --ui-selection-text: #0f172a;
+  --ui-selection-bg: rgba(15, 118, 110, 0.24);
+  --ui-selection-text: #0c2a28;
 
   /* Hero and elevation */
   --ui-hero-overlay: linear-gradient(
-    180deg,
-    rgba(15, 23, 42, 0.18) 0%,
-    rgba(15, 23, 42, 0.36) 100%
+    100deg,
+    rgba(3, 32, 31, 0.78) 0%,
+    rgba(3, 32, 31, 0.52) 36%,
+    rgba(3, 32, 31, 0.24) 66%,
+    rgba(3, 32, 31, 0.32) 100%
   );
-  --ui-shadow-panel: 0 24px 48px -32px rgba(15, 23, 42, 0.28);
-  --ui-shadow-elevated: 0 18px 40px -24px rgba(15, 23, 42, 0.18);
+  --ui-shadow-panel: 0 24px 48px -32px rgba(8, 47, 45, 0.3);
+  --ui-shadow-elevated: 0 18px 40px -24px rgba(8, 47, 45, 0.2);
 
   /* Shape and spacing */
   --ui-radius-panel: 1.5rem;
@@ -60,53 +62,55 @@
   color-scheme: dark;
 
   /* App shell */
-  --ui-app-bg: #050816;
-  --ui-shell-bg: #0b1020;
+  --ui-app-bg: #031312;
+  --ui-shell-bg: #071f1d;
 
   /* Surfaces */
-  --ui-surface-primary: #0f172a;
-  --ui-surface-secondary: #131d33;
-  --ui-surface-elevated: #18243a;
-  --ui-surface-inset: #0b1428;
+  --ui-surface-primary: #0b2624;
+  --ui-surface-secondary: #10302d;
+  --ui-surface-elevated: #153a36;
+  --ui-surface-inset: #071e1c;
 
   /* Borders */
-  --ui-border-soft: #1d2940;
-  --ui-border-strong: #293854;
+  --ui-border-soft: #1c3d39;
+  --ui-border-strong: #2b544e;
 
   /* Text */
-  --ui-text-primary: #f8fafc;
-  --ui-text-secondary: #cbd5e1;
-  --ui-text-muted: #8ea0bf;
-  --ui-text-completed: #8fa0bd;
-  --ui-text-inverse: #020617;
+  --ui-text-primary: #f1fbf9;
+  --ui-text-secondary: #c6e3de;
+  --ui-text-muted: #92b8b1;
+  --ui-text-completed: #8aa9a4;
+  --ui-text-inverse: #02100f;
 
   /* Accent and state */
-  --ui-accent: #f472b6;
-  --ui-accent-hover: #ec4899;
-  --ui-success: #34d399;
+  --ui-accent: #2dd4bf;
+  --ui-accent-hover: #14b8a6;
+  --ui-success: #4ade80;
   --ui-danger: #f87171;
-  --ui-focus-ring: rgba(244, 114, 182, 0.32);
-  --ui-accent-glow-soft: rgba(244, 114, 182, 0.03);
-  --ui-accent-border-soft: #664268;
-  --ui-accent-border-medium: #855281;
-  --ui-accent-border-strong: #a65c91;
-  --ui-accent-border-input: #935687;
-  --ui-accent-surface-soft: #29243e;
-  --ui-accent-surface-checkbox: #3b2c4b;
-  --ui-accent-shadow-soft: rgba(244, 114, 182, 0.1);
-  --ui-accent-shadow-checkbox: rgba(244, 114, 182, 0.14);
-  --ui-surface-elevated-translucent: rgba(24, 36, 58, 0.88);
-  --ui-selection-bg: #f38bc2;
-  --ui-selection-text: #020617;
+  --ui-focus-ring: rgba(45, 212, 191, 0.3);
+  --ui-accent-glow-soft: rgba(45, 212, 191, 0.05);
+  --ui-accent-border-soft: #2c5c55;
+  --ui-accent-border-medium: #387a70;
+  --ui-accent-border-strong: #4a9c8f;
+  --ui-accent-border-input: #3f8b80;
+  --ui-accent-surface-soft: #123430;
+  --ui-accent-surface-checkbox: #1d4a43;
+  --ui-accent-shadow-soft: rgba(45, 212, 191, 0.1);
+  --ui-accent-shadow-checkbox: rgba(45, 212, 191, 0.14);
+  --ui-surface-elevated-translucent: rgba(21, 58, 54, 0.88);
+  --ui-selection-bg: #2dd4bf;
+  --ui-selection-text: #02100f;
 
   /* Hero and elevation */
   --ui-hero-overlay: linear-gradient(
-    180deg,
-    rgba(2, 6, 23, 0.08) 0%,
-    rgba(2, 6, 23, 0.32) 100%
+    100deg,
+    rgba(1, 12, 11, 0.62) 0%,
+    rgba(1, 12, 11, 0.4) 40%,
+    rgba(1, 12, 11, 0.14) 70%,
+    rgba(1, 12, 11, 0.22) 100%
   );
-  --ui-shadow-panel: 0 32px 80px -44px rgba(2, 6, 23, 0.86);
-  --ui-shadow-elevated: 0 24px 56px -36px rgba(2, 6, 23, 0.72);
+  --ui-shadow-panel: 0 32px 80px -44px rgba(1, 10, 9, 0.88);
+  --ui-shadow-elevated: 0 24px 56px -36px rgba(1, 10, 9, 0.74);
 
   /* Shape and spacing */
   --ui-radius-panel: 1.5rem;

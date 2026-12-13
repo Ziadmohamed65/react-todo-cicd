@@ -44,7 +44,12 @@ export default function TodosHeader() {
       className={`${getHeaderImageClass(hours)} ui-divider relative overflow-hidden border-b bg-cover bg-center`}
       data-testid="todos-header-bg"
     >
-      <div className="flex items-start justify-between px-4 py-6 md:px-6 md:py-8 lg:px-8 lg:py-10">
+      <div
+        aria-hidden="true"
+        className="ui-hero-overlay pointer-events-none absolute inset-0"
+      />
+
+      <div className="relative flex items-start justify-between px-4 py-6 md:px-6 md:py-8 lg:px-8 lg:py-10">
         <div>
           <h1
             className="text-2xl text-white md:text-3xl lg:text-4xl"

@@ -221,18 +221,19 @@
     min-width: auto;
     min-height: auto;
     border: 0;
-    background: transparent;
-    color: rgba(248, 250, 252, 0.92);
+    background-color: rgba(2, 20, 19, 0.38);
+    color: #f8fafc;
+    backdrop-filter: blur(4px);
   }
 
   .ui-icon-button--hero:hover {
-    background: transparent;
-    color: var(--ui-accent);
+    background-color: rgba(2, 20, 19, 0.55);
+    color: #ffffff;
   }
 
   .ui-icon-button--hero:focus-visible {
     border-color: transparent;
-    color: var(--ui-accent);
+    color: #ffffff;
   }
 
   .ui-hero-overlay {
@@ -353,21 +354,7 @@
 
 @theme {
   /* Custom background images */
-  --background-image-todo-header-day: url("/src/assets/header-day.jpg");
-  --background-image-todo-header-afternoon: url("/src/assets/header-afternoon.jpg");
-  --background-image-todo-header-night: url("/src/assets/header-night.jpg");
+  --background-image-todo-header-day: url("./assets/lagoon-day.svg");
+  --background-image-todo-header-afternoon: url("./assets/lagoon-afternoon.svg");
+  --background-image-todo-header-night: url("./assets/lagoon-night.svg");
 }
-
-/*
-.bg-todo-header-day {
-    background-image: url('/src/assets/header-day.jpg');
-}
-
-.bg-todo-header-afternoon {
-    background-image: url('/src/assets/header-afternoon.jpg');
-}
-
-.bg-todo-header-night {
-    background-image: url('/src/assets/header-night.jpg');
-}
-*/

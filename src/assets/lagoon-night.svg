@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a quiet night lagoon">
+  <defs>
+    <linearGradient id="night-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020814"/>
+      <stop offset="0.5" stop-color="#062433"/>
+      <stop offset="1" stop-color="#0a3b3c"/>
+    </linearGradient>
+    <linearGradient id="night-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f4a49"/>
+      <stop offset="0.55" stop-color="#082f31"/>
+      <stop offset="1" stop-color="#041e21"/>
+    </linearGradient>
+    <linearGradient id="night-aurora" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7d5" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#6ee7d5" stop-opacity="0.55"/>
+      <stop offset="0.7" stop-color="#2dd4bf" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="night-aurora-2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7f3d0" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#a7f3d0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="night-moon-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e8fff9" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#b7f5e8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#b7f5e8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="night-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#night-sky)"/>
+
+  <path d="M-100 300 C 180 120 380 420 640 230 C 840 90 1030 260 1300 150 L1300 -40 L-100 -40 Z" fill="url(#night-aurora)" filter="url(#night-blur)"/>
+  <path d="M-60 380 C 210 250 430 470 690 320 C 900 200 1080 330 1280 260 L1280 60 L-60 60 Z" fill="url(#night-aurora-2)" filter="url(#night-blur)" opacity="0.8"/>
+
+  <g fill="#e8fff9">
+    <circle cx="120" cy="110" r="2.6" opacity="0.9"/>
+    <circle cx="245" cy="70" r="1.8" opacity="0.7"/>
+    <circle cx="330" cy="180" r="2.2" opacity="0.8"/>
+    <circle cx="455" cy="95" r="1.6" opacity="0.6"/>
+    <circle cx="540" cy="205" r="2.8" opacity="0.9"/>
+    <circle cx="660" cy="120" r="1.7" opacity="0.65"/>
+    <circle cx="750" cy="245" r="2" opacity="0.75"/>
+    <circle cx="820" cy="70" r="2.4" opacity="0.85"/>
+    <circle cx="1015" cy="120" r="1.8" opacity="0.7"/>
+    <circle cx="1100" cy="205" r="2.4" opacity="0.8"/>
+    <circle cx="1160" cy="80" r="1.6" opacity="0.6"/>
+    <circle cx="180" cy="265" r="1.5" opacity="0.55"/>
+    <circle cx="600" cy="40" r="1.5" opacity="0.6"/>
+    <circle cx="940" cy="290" r="1.6" opacity="0.55"/>
+    <circle cx="700" cy="330" r="1.4" opacity="0.5"/>
+    <circle cx="380" cy="300" r="1.4" opacity="0.5"/>
+  </g>
+
+  <g stroke="#d8fff6" stroke-width="2" stroke-linecap="round" opacity="0.75">
+    <path d="M430 150 v 18 M421 159 h 18"/>
+    <path d="M1090 260 v 14 M1083 267 h 14"/>
+    <path d="M185 200 v 14 M178 207 h 14"/>
+  </g>
+
+  <circle cx="900" cy="190" r="170" fill="url(#night-moon-glow)"/>
+  <circle cx="900" cy="190" r="62" fill="#ecfffa"/>
+  <circle cx="877" cy="176" r="62" fill="#082536"/>
+
+  <path d="M0 520 C 170 492 330 500 480 516 C 650 534 810 500 980 510 C 1090 516 1155 508 1200 500 L1200 800 L0 800 Z" fill="#0a2f33" opacity="0.95"/>
+  <path d="M0 552 C 210 540 390 548 570 558 C 770 570 970 556 1200 536 L1200 800 L0 800 Z" fill="url(#night-water)"/>
+
+  <g fill="#7ee9d9" opacity="0.4">
+    <rect x="832" y="574" width="140" height="6" rx="3"/>
+    <rect x="860" y="598" width="88" height="5" rx="2.5"/>
+    <rect x="812" y="622" width="170" height="4" rx="2"/>
+    <rect x="855" y="650" width="95" height="4" rx="2"/>
+    <rect x="880" y="680" width="52" height="3" rx="1.5"/>
+  </g>
+
+  <path d="M0 640 C 190 612 350 656 500 724 C 580 760 610 800 610 800 L0 800 Z" fill="#041a1b"/>
+  <path d="M1200 646 C 1080 636 990 668 910 706 C 860 730 835 764 828 800 L1200 800 Z" fill="#031617"/>
+
+  <g fill="#6ee7d5" opacity="0.65">
+    <circle cx="150" cy="700" r="3"/>
+    <circle cx="215" cy="735" r="2.2"/>
+    <circle cx="290" cy="690" r="2.4"/>
+    <circle cx="360" cy="750" r="2"/>
+    <circle cx="1040" cy="712" r="2.4"/>
+    <circle cx="1100" cy="740" r="2"/>
+  </g>
+
+  <g stroke="#0a3b3c" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <path d="M160 700 q -6 -46 8 -72"/>
+    <path d="M173 704 q 10 -38 30 -54"/>
+    <path d="M1040 704 q -6 -40 8 -64"/>
+    <path d="M1053 708 q 10 -32 28 -46"/>
+  </g>
+</svg>

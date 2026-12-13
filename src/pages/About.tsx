@@ -1,3 +1,4 @@
+
 import { NavLink } from "react-router-dom";
 
 function About() {
@@ -11,13 +12,15 @@ function About() {
       </h1>
 
       <p className="mt-5 text-base leading-7 sm:text-lg">
-        This is a simple to-do list app to demonstrate my React knowledge.
+        This is a simple To-Do List application developed to demonstrate
+        Continuous Integration and Continuous Deployment (CI/CD) practices
+        in software development.
       </p>
 
       <p className="mt-5">
         <a
           className="ui-link-accent border-b border-current font-medium"
-          href="https://github.com/Phixyn/react-todo-app"
+          href="https://github.com/Ziadmohamed65/react-todo-cicd"
           target="_blank"
           rel="noreferrer"
         >
