@@ -18,9 +18,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.workflow_run.head_sha }}
-
+        
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
@@ -32,9 +30,6 @@ jobs:
 
       - name: Build production bundle
         run: npm run build
-
-      - name: Add SPA fallback page
-        run: cp dist/index.html dist/404.html
 
       - name: Upload production build
         uses: actions/upload-artifact@v7
