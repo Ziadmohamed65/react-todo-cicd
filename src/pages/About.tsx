@@ -11,12 +11,6 @@ function About() {
         About
       </h1>
 
-      <p className="mt-5 text-base leading-7 sm:text-lg">
-        This is a simple To-Do List application developed to demonstrate
-        Continuous Integration and Continuous Deployment (CI/CD) practices
-        in software development.
-      </p>
-
       <p className="mt-5">
         <a
           className="ui-link-accent border-b border-current font-medium"
